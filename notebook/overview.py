@@ -709,7 +709,7 @@ def _(ALPHA, SIGNIFICANCE_TESTS, pd):
             correct, unknown, incorrect, timeouts, errors, out_of_memory,
         ) in table.itertuples(index=False):
             cells = [
-                engine.upper(),
+                "SpeCS" if engine.upper() == "SPECS" else engine.upper(),
                 f"{mean:.0f}", f"{median:.0f}",
                 str(correct), str(unknown), str(incorrect),
                 str(timeouts), str(errors), str(out_of_memory),
